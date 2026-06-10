@@ -35,7 +35,7 @@
 
 
 /* =========================================
-   2. RESET & BASE
+   2. RESET & BASE (Termasuk Smooth Scrolling)
    ========================================= */
 * {
   margin: 0;
@@ -45,7 +45,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 80px; /* Mencegah header sticky menutupi konten saat di-klik */
 }
 
 body {
@@ -165,7 +165,7 @@ header {
 /* --- Tombol Dicoding Navbar (Putih + Shine + Glow Biru) --- */
 .btn-nav {
   background: var(--text-primary) !important;
-  color: #ffffff !important; /* Teks tetap putih */
+  color: #ffffff !important;
   padding: 6px 14px !important;
   border-radius: 980px;
   font-size: 12px !important;
@@ -193,7 +193,7 @@ header {
 
 .btn-nav:hover {
   background: var(--accent-blue) !important;
-  color: #ffffff !important; /* Memastikan teks tetap putih saat hover */
+  color: #ffffff !important;
   transform: translateY(-2px) scale(1.02);
   box-shadow: var(--shadow-glow);
 }
@@ -428,7 +428,6 @@ h1 {
   width: 100%;
 }
 
-/* Overlay agar seluruh kartu bisa diklik */
 .card-click-overlay {
   position: absolute;
   top: 0;
@@ -447,10 +446,11 @@ h1 {
   box-shadow: var(--shadow-sm);
   border: 1px solid rgba(0, 113, 227, 0.2);
   border-left: 3px solid transparent;
-  transition: box-shadow 0.5s ease, border-color 0.5s ease, transform 0.5s ease;
   position: relative;
   overflow: hidden;
   cursor: pointer;
+  transition: filter 0.5s ease, opacity 0.5s ease, transform 0.5s ease, box-shadow 0.5s ease, border-color 0.5s ease;
+  will-change: filter, opacity, transform;
 }
 
 .article-card::before {
@@ -605,25 +605,64 @@ h1 {
   align-self: stretch;
   min-width: auto;
   width: 100%;
-  order: -1;
+  order: -1; /* Tetap di atas pada tampilan mobile */
 }
 
+/* Hover effect disamakan persis dengan article-card */
 .profile-card {
   background: linear-gradient(135deg, var(--bg-card) 0%, rgba(0, 113, 227, 0.04) 100%);
   border-radius: var(--radius-lg);
   padding: 24px;
   box-shadow: var(--shadow-sm);
   border: 1px solid rgba(0, 113, 227, 0.2);
+  border-left: 3px solid transparent;
   display: flex;
   flex-direction: column;
   gap: 20px;
-  transition: box-shadow 0.5s ease, border-color 0.5s ease;
-  /* Tidak ada animasi blur/opacity dari JS di sini, sesuai permintaan */
+  position: relative;
+  overflow: hidden;
+  transition: filter 0.5s ease, opacity 0.5s ease, transform 0.5s ease, box-shadow 0.5s ease, border-color 0.5s ease;
+  will-change: filter, opacity, transform;
+}
+
+.profile-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 113, 227, 0.6), transparent);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.profile-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(0, 113, 227, 0.03), transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
 }
 
 .profile-card:hover {
+  transform: translateY(-4px);
   box-shadow: var(--shadow-lg);
   border-color: var(--border-hover);
+  border-left-color: var(--accent-blue);
+}
+
+.profile-card:hover::before {
+  opacity: 1;
+}
+
+.profile-card:hover::after {
+  opacity: 1;
 }
 
 .profile-header {
@@ -1134,9 +1173,41 @@ footer {
   }
 }
 
+/* =========================================
+   11. MOBILE RESPONSIVENESS TWEAKS
+   ========================================= */
+@media (max-width: 767px) {
+  .hero {
+    padding: 40px 0 30px;
+    min-height: 50vh;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .lead {
+    font-size: 15px;
+  }
+
+  .article-card, 
+  .profile-card {
+    padding: 20px;
+  }
+
+  .profile-column {
+    order: -1; /* Memastikan profil tetap di atas artikel pada mobile */
+    width: 100%;
+  }
+
+  .main-container {
+    gap: 16px;
+  }
+}
+
 
 /* =========================================
-   11. UTILITIES & ANIMATIONS
+   12. UTILITIES & ANIMATIONS
    ========================================= */
 .live-dot {
   width: 8px;
