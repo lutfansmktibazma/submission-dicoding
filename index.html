@@ -3,98 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jurnal perjalanan Lutfan Izzat dalam mempelajari Web Development">
     <title>Lutfan Izzat — Web Development Journey</title>
-    
+    <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <div class="page-wrapper">
-        
-        <!-- Header & Navigation -->
-        <header>
-            <nav class="top-nav" aria-label="Main Navigation">
+    <header>
+        <div class="page-wrapper">
+            <nav class="top-nav">
                 <a href="#" class="nav-logo">Lutfan.</a>
-                <ul class="nav-links">
-                    <li><a href="#beginning">Beginning</a></li>
-                    <li><a href="#learning">Learning</a></li>
-                    <li><a href="#future">Future</a></li>
-                    <li><a href="https://www.dicoding.com/profile/lutfanizzat" target="_blank" rel="noopener noreferrer" class="btn-nav">Dicoding</a></li>
-                </ul>
+                <div class="nav-links">
+                    <a href="#beginning">Beginning</a>
+                    <a href="#learning">Learning</a>
+                    <a href="#future">Future</a>
+                    <a href="https://www.dicoding.com/profile/lutfanizzat" class="btn-nav">Dicoding</a>
+                </div>
             </nav>
-        </header>
+        </div>
+    </header>
 
-        <!-- Hero Section -->
+    <main class="page-wrapper">
         <section class="hero">
+            <div class="hero-gradient"></div>
             <div class="hero-content">
                 <div class="hero-badge">
                     <span class="badge-dot"></span>
-                    <span>Available for opportunities</span>
+                    Available for opportunities
                 </div>
                 <h1>A Small Story About<br>Learning Web Development.</h1>
-                <p class="lead">
-                    Dokumentasi perjalanan dari rasa ingin tahu menjadi developer. Fokus pada kode bersih, desain fungsional, dan pembelajaran berkelanjutan.
-                </p>
+                <p class="lead">Dokumentasi perjalanan dari rasa ingin tahu menjadi developer. Fokus pada kode bersih, desain fungsional, dan pembelajaran berkelanjutan.</p>
                 <div class="hero-cta">
                     <a href="#beginning" class="btn-primary">Read Story</a>
                     <a href="mailto:kontak@contoh.com" class="btn-secondary">Contact Me</a>
                 </div>
             </div>
-            <div class="hero-gradient"></div>
         </section>
 
-        <!-- Main Layout -->
         <div class="main-container">
-            
-            <!-- Left Column: Blog Articles -->
-            <main class="articles-column">
-                
-                <article id="beginning" class="article-card" data-fade>
+            <!-- Articles Column -->
+            <section class="articles-column">
+                <article id="beginning" class="article-card reveal-on-scroll">
                     <div class="card-header">
                         <div class="card-meta">
                             <span class="meta-number">01</span>
                             <span class="meta-label">The Beginning</span>
                         </div>
                         <div class="card-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                                <path d="M2 17l10 5 10-5"/>
-                                <path d="M2 12l10 5 10-5"/>
-                            </svg>
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
                         </div>
                     </div>
                     <h2>Awal Mula Rasa Ingin Tahu</h2>
-                    <p>
-                        Semuanya dimulai dari pertanyaan sederhana: <em>"Bagaimana situs web bekerja?"</em> 
-                        Membuka editor kode pertama dan melihat HTML berubah menjadi halaman web adalah momen yang mengubah arah hidup saya. 
-                        Saya menyadari bahwa kode bukan sekadar sintaks, melainkan medium untuk mencipta.
-                    </p>
+                    <p>Semuanya dimulai dari pertanyaan sederhana: "Bagaimana situs web bekerja?" Membuka editor kode pertama dan melihat HTML berubah menjadi halaman web adalah momen yang mengubah arah hidup saya. Saya menyadari bahwa kode bukan sekadar sintaks, melainkan medium untuk mencipta.</p>
                 </article>
 
-                <article id="learning" class="article-card" data-fade>
+                <article id="learning" class="article-card reveal-on-scroll">
                     <div class="card-header">
                         <div class="card-meta">
                             <span class="meta-number">02</span>
                             <span class="meta-label">The Process</span>
                         </div>
                         <div class="card-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <polyline points="16 18 22 12 16 6"/>
-                                <polyline points="8 6 2 12 8 18"/>
-                            </svg>
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                         </div>
                     </div>
                     <h2>Belajar, Debug, Ulangi</h2>
-                    <p>
-                        Menguasai <strong>HTML, CSS, JavaScript</strong> hanya permulaan. Tantangan sesungguhnya adalah memahami alur kerja modern: 
-                        <strong>Git, responsive design, accessibility</strong>, dan optimasi performa. Platform seperti <strong>Dicoding</strong> menjadi 
-                        katalisator yang memaksa saya menulis kode yang tidak hanya berjalan, tapi juga rapi dan scalable.
-                    </p>
+                    <p>Menguasai HTML, CSS, JavaScript hanya permulaan. Tantangan sesungguhnya adalah memahami alur kerja modern: Git, responsive design, accessibility, dan optimasi performa. Platform seperti Dicoding menjadi katalisator yang memaksa saya menulis kode yang tidak hanya berjalan, tapi juga rapi dan scalable.</p>
                     <div class="tech-stack-preview">
                         <span class="tech-mini">HTML5</span>
                         <span class="tech-mini">CSS3</span>
@@ -103,55 +78,39 @@
                     </div>
                 </article>
 
-                <article id="future" class="article-card featured" data-fade>
+                <article id="future" class="article-card reveal-on-scroll">
                     <div class="card-header">
                         <div class="card-meta">
                             <span class="meta-number">03</span>
                             <span class="meta-label">Looking Forward</span>
                         </div>
                         <div class="card-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <circle cx="12" cy="12" r="10"/>
-                                <polyline points="12 6 12 12 16 14"/>
-                            </svg>
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                         </div>
                     </div>
                     <h2>Front-End & Beyond</h2>
-                    <p>
-                        Tujuan saya jelas: menjadi <strong>Front-End Developer</strong> yang menghubungkan desain dengan teknologi. 
-                        Saya ingin membangun pengalaman digital yang cepat, aksesibel, dan bermakna. Perjalanan ini panjang, tapi saya siap untuk tahap berikutnya.
-                    </p>
+                    <p>Tujuan saya jelas: menjadi Front-End Developer yang menghubungkan desain dengan teknologi. Saya ingin membangun pengalaman digital yang cepat, aksesibel, dan bermakna. Perjalanan ini panjang, tapi saya siap untuk tahap berikutnya.</p>
                 </article>
+            </section>
 
-            </main>
-
-            <!-- Right Column: Profile Aside -->
+            <!-- Profile Column (Aside) -->
             <aside class="profile-column">
-                <div class="profile-card" data-fade>
-                    
+                <div class="profile-card reveal-on-scroll">
                     <div class="profile-header">
                         <div class="avatar-wrapper">
-                            <img 
-                                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&h=120&q=80" 
-                                alt="Foto profil Lutfan Izzat, seorang siswa dan calon pengembang web" 
-                                class="avatar"
-                                width="64" 
-                                height="64"
-                            >
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&h=120&q=80" alt="Lutfan Izzat" class="avatar">
                             <div class="avatar-ring"></div>
                         </div>
                         <div class="profile-info">
-                            <h3 class="profile-name">Lutfan Izzat</h3>
-                            <p class="profile-school">SMK TI BAZMA</p>
+                            <div class="profile-name">Lutfan Izzat</div>
+                            <div class="profile-school">SMK TI BAZMA</div>
                         </div>
                     </div>
-
+                    
                     <div class="profile-divider"></div>
-
-                    <p class="profile-bio">
-                        Siswa yang berdedikasi untuk menguasai seni pengembangan front-end. Percaya pada kekuatan kode yang bersih dan desain yang bijaksana.
-                    </p>
-
+                    
+                    <p class="profile-bio">Siswa yang berdedikasi untuk menguasai seni pengembangan front-end. Percaya pada kekuatan kode yang bersih dan desain yang bijaksana.</p>
+                    
                     <div class="stats-row">
                         <div class="stat-item">
                             <span class="stat-value">3+</span>
@@ -169,12 +128,14 @@
                         </div>
                     </div>
 
-                    <!-- Currently Learning Section -->
                     <div class="focus-section">
-                        <h4 class="focus-title">Currently Learning</h4>
+                        <div class="focus-title">Currently Learning</div>
                         <div class="focus-item">
                             <div class="focus-header">
-                                <span class="focus-name">Advanced Front-End</span>
+                                <div style="display: flex; align-items: center; gap: 8px;">
+                                    <span class="live-dot"></span>
+                                    <span class="focus-name">Advanced Front-End</span>
+                                </div>
                                 <span class="focus-percent">75%</span>
                             </div>
                             <div class="progress-bar">
@@ -183,135 +144,102 @@
                         </div>
                     </div>
 
-                    <!-- Tech Stack Section -->
                     <div class="stack-section">
-                        <h4 class="stack-title">Tech Stack</h4>
+                        <div class="stack-title">Tech Stack</div>
                         <div class="stack-grid">
-                            <div class="stack-item">HTML5</div>
-                            <div class="stack-item">CSS3</div>
-                            <div class="stack-item">JavaScript</div>
-                            <div class="stack-item">Git</div>
-                            <div class="stack-item">Figma</div>
-                            <div class="stack-item">Responsive</div>
+                            <span class="stack-item">HTML5</span>
+                            <span class="stack-item">CSS3</span>
+                            <span class="stack-item">JavaScript</span>
+                            <span class="stack-item">Git</span>
+                            <span class="stack-item">Figma</span>
+                            <span class="stack-item">Responsive</span>
                         </div>
                     </div>
 
-                    <a href="mailto:kontak@contoh.com" class="btn-primary full">
-                        <span>Hubungi Saya</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
+                    <a href="mailto:kontak@contoh.com" class="btn-aside-cta">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="flex-shrink:0;">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
                         </svg>
+                        Hubungi Saya
                     </a>
 
                     <div class="social-links">
                         <a href="#" class="social-link" aria-label="GitHub">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                            </svg>
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                         </a>
                         <a href="#" class="social-link" aria-label="LinkedIn">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                            </svg>
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
                         </a>
-                        <a href="https://www.dicoding.com/profile/lutfanizzat" class="social-link" aria-label="Dicoding" target="_blank" rel="noopener noreferrer">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                                <path d="M2 17l10 5 10-5"/>
-                                <path d="M2 12l10 5 10-5"/>
-                            </svg>
+                        <a href="https://instagram.com/username" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                         </a>
                     </div>
-
                 </div>
             </aside>
-
         </div>
+    </main>
 
-        <!-- Footer -->
-        <footer>
+    <footer>
+        <div class="page-wrapper">
             <div class="footer-content">
                 <div class="footer-left">
-                    <p>&copy; 2026 Lutfan Izzat.</p>
-                    <p class="footer-tagline">Crafted with passion & precision.</p>
+                    <span>© 2026 Lutfan Izzat.</span>
+                    <span class="footer-tagline">Crafted with passion & precision.</span>
                 </div>
                 <div class="footer-links">
                     <a href="#">GitHub</a>
                     <a href="#">LinkedIn</a>
-                    <a href="https://www.dicoding.com/profile/lutfanizzat" target="_blank" rel="noopener noreferrer">Dicoding</a>
+                    <a href="https://www.dicoding.com/profile/lutfanizzat">Dicoding</a>
                 </div>
             </div>
-        </footer>
+        </div>
+    </footer>
 
-    </div>
-
-    <!-- Scroll-Linked Fade Animation -->
+    <!-- Script untuk Animasi Scroll & Parallax -->
     <script>
-        const fadeElements = document.querySelectorAll('[data-fade]');
-        
-        function updateFade() {
-            const windowHeight = window.innerHeight;
-            const fadeRange = windowHeight * 0.5;
-            
-            fadeElements.forEach(el => {
-                const rect = el.getBoundingClientRect();
-                const elementTop = rect.top;
-                const elementBottom = rect.bottom;
-                
-                let opacity = 0.15;
-                let scale = 0.92;
-                let blur = 8;
-                let translateY = 40;
-                
-                if (elementTop >= 0 && elementBottom <= windowHeight) {
-                    opacity = 1;
-                    scale = 1;
-                    blur = 0;
-                    translateY = 0;
-                }
-                else if (elementBottom > windowHeight && elementTop < windowHeight) {
-                    const progress = (windowHeight - elementTop) / fadeRange;
-                    const easedProgress = Math.pow(progress, 0.7);
-                    
-                    opacity = 0.15 + (0.85 * easedProgress);
-                    scale = 0.92 + (0.08 * easedProgress);
-                    blur = 8 * (1 - easedProgress);
-                    translateY = 40 * (1 - easedProgress);
-                }
-                else if (elementTop < 0 && elementBottom > 0) {
-                    const progress = Math.abs(elementTop) / fadeRange;
-                    const easedProgress = Math.pow(progress, 0.7);
-                    
-                    opacity = 1 - (0.85 * easedProgress);
-                    scale = 1 - (0.08 * easedProgress);
-                    blur = 8 * easedProgress;
-                    translateY = -40 * easedProgress;
-                }
-                
-                opacity = Math.max(0.15, Math.min(1, opacity));
-                scale = Math.max(0.92, Math.min(1, scale));
-                blur = Math.max(0, Math.min(8, blur));
-                
-                el.style.opacity = opacity;
-                el.style.transform = `translateY(${translateY}px) scale(${scale})`;
-                el.style.filter = `blur(${blur}px)`;
-            });
-        }
-        
-        let ticking = false;
-        window.addEventListener('scroll', () => {
-            if (!ticking) {
-                window.requestAnimationFrame(() => {
-                    updateFade();
-                    ticking = false;
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. SCROLL REVEAL (Fade + Blur)
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px 0px -50px 0px', // Trigger sedikit sebelum elemen sepenuhnya terlihat
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target); // Hanya animasi sekali agar performa tetap ringan
+                    }
                 });
-                ticking = true;
-            }
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-on-scroll');
+            revealElements.forEach(el => observer.observe(el));
+
+            // 2. PARALLAX EFFECT PADA HERO
+            let ticking = false;
+            const heroContent = document.querySelector('.hero-content');
+            
+            window.addEventListener('scroll', () => {
+                if (!ticking) {
+                    window.requestAnimationFrame(() => {
+                        const scrolled = window.scrollY;
+                        const windowHeight = window.innerHeight;
+                        
+                        // Hanya jalankan parallax jika hero masih dalam viewport untuk menghemat performa
+                        if (heroContent && scrolled < windowHeight) {
+                            // Efek gerak ke bawah lebih lambat dari scroll (0.35x kecepatan)
+                            heroContent.style.transform = `translateY(${scrolled * 0.35}px)`;
+                            // Efek fade out halus saat scroll ke bawah
+                            heroContent.style.opacity = Math.max(0, 1 - (scrolled / (windowHeight * 0.8)));
+                        }
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            });
         });
-        
-        updateFade();
-        window.addEventListener('resize', updateFade);
     </script>
 </body>
 </html>
